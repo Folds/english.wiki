@@ -1,10 +1,10 @@
 This page is the [English](https://github.com/Folds/english/wiki) programming language's Git Cheat Sheet.  
 
-git can be run from a Linux shell, with the current directory set to whichever directory contains the Plain English code.
+`git` can be run from a Linux shell, with the current directory set to whichever directory contains the Plain English code.
 
-`git status`     shows which files (except the ones listed below) are not up-to-date in the repository.
+`git status` shows which files (except the ones listed in `.gitignore`) are not up-to-date in the repository.
 
-`git add <(possibly wildcarded) filename>`  tells git that the current version of the file should be staged.  Staged files will be pushed into the repository during the next commit.
+`git add <(possibly wildcarded) filename>` tells git that the current version of the file should be staged.  Staged files will be pushed into the repository during the next commit.
 
 `git reset HEAD <(possibly wildcarded) filename>`  subtract a file from the staging area.
 
@@ -57,4 +57,4 @@ To show the log entries since (or until) a particular time:
 
 `git log <any other options> <filepath as last option>`
 
-`gitk `          GUI version of git log
+`gitk`          GUI version of git log
