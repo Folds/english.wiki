@@ -1,5 +1,6 @@
 This page is part of the [English](https://github.com/Folds/english/wiki) programming language's [Git Cheat Sheet](https://github.com/Folds/english/wiki/Git-Commands).  
-This page shows how to move a branch name backwards, to an earlier snapshot in the repository.
+This page shows how to move a local branch name backwards, to an earlier snapshot in the repository.
+You can also [Fast Forward a Local Branch](https://github.com/Folds/english/wiki/Fast-Forwarding-a-Local-Branch).
 
 **Caution:**  Do not move a branch backwards across a GitHub cloning step.
 In other words, it is OK to move branches back and forth within the portion of your local repository's history that is more recent than the last time you cloned to or from GitHub.
