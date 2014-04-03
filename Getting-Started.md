@@ -1,3 +1,4 @@
+This page is part of the [English](https://github.com/Folds/english/wiki) programming language's [Git Cheat Sheet](https://github.com/Folds/english/wiki/Git-Commands).  
 This page is based on http://lifehacker.com/5983680/how-the-heck-do-i-use-github
 
 1. Sign up for GitHub at: https://github.com/
