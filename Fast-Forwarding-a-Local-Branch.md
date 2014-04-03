@@ -32,11 +32,11 @@ To promote a `topic` branch to be the local `master`.  This procedure assumes `m
 `git status` (and verify that the `working directory is clean`.)  
 `git branch -v` (and verify that `topic` is the current branch.)  
 `git checkout development`  
-`git merge topic`
+`git merge topic`  
 `git checkout proposed`  
-`git merge development`
+`git merge development`  
 `git checkout master`  
-`git merge development`
-`git branch -v`
-`git checkout topic`
+`git merge development`  
+`git branch -v`  
+`git checkout topic`  
 
