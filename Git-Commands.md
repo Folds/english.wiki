@@ -12,7 +12,7 @@ You can [Move a Branch Backwards](https://github.com/Folds/english/wiki/Moving-a
 
 `git add <(possibly wildcarded) filename>` tells git that the current version of the file should be staged.  Staged files will be pushed into the repository during the next commit.
 
-`git reset HEAD <(possibly wildcarded) filename>`  subtract a file from the staging area.
+`git reset HEAD <(possibly wildcarded) filename>` subtracts a file from the staging area.
 
 `git rm <(possibly wildcarded) filename>` tells git that a file that has been deleted from the working directory should be staged for removal from the repository's latest set.
 
