@@ -1,6 +1,8 @@
 Welcome to the English programming language wiki!
 
-The [Getting Started](https://github.com/Folds/english/wiki/Getting-Started) page describes how to get started using git, GitHub, and this repository. It links to relevant sections of the [Pro Git](http://git-scm.com/book/) book.  There are also pages about common [Git Commands](https://github.com/Folds/english/wiki/Git-Commands) and [Moving a Branch Backwards](https://github.com/Folds/english/wiki/Moving-a-Branch-Backwards).
+The [Git cheatsheet](https://github.com/Folds/english/wiki/Git-Commands) has common Git commands, and links to common scenarios, such as:
+* [Getting Started](https://github.com/Folds/english/wiki/Getting-Started) using git, GitHub, and this repository, with links to relevant sections of the [Pro Git](http://git-scm.com/book/) book.
+* [Moving a Branch Backwards](https://github.com/Folds/english/wiki/Moving-a-Branch-Backwards).
 
 The [Branches](https://github.com/Folds/english/wiki/Branches) page explains the three major branches in this repository: The master branch, the proposed branch, and the development branch.
 
