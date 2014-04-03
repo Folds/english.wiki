@@ -8,7 +8,7 @@ The goals of this project are to:
 Major issues have yet to be decided, including:
 * The language name.
 * The open-source license.
-* What language to emit.
+* What language to emit.  
 If you have thoughts about any of these issues, please provide your input.
 
 The [Git cheatsheet](https://github.com/Folds/english/wiki/Git-Commands) has common Git commands, and links to common scenarios, such as:
