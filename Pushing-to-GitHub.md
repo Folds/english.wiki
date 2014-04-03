@@ -21,4 +21,4 @@ In other words, it is OK to move branches back and forth within the portion of y
 
 17. Use `gitk` to tag the current local snapshot.  The purpose of the tag is to prevent accidentally moving a branch backwards through this snapshot (which has been pushed to the server).  For example, if the next build number is `0272`, and the snapshot was pushed to the server's `development` branch, create a tag like named `0272_development` and described as `Checked in GitHub development`.
 
-18. Use `git checkout topic` to switch back to a local topic branch.
+18. Use `git checkout topic` to switch back to a local `topic` branch.
