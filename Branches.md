@@ -1,3 +1,4 @@
+This page is part of the [English](https://github.com/Folds/english/wiki) programming language's [Git Cheat Sheet](https://github.com/Folds/english/wiki/Git-Commands).  
 This repository contains sample code for a possible future English programming environment.  The repository contains three main branches, and various topic branches.  The three main branches are:
 
 1. Master.  The master branch contains versions that have been extensively tested and/or demonstrated, and have up-to-date documentation.  The documentation just needs to be correct.  Documentation for the sake of documentation is not desirable.
