@@ -1,5 +1,11 @@
 This page is the [English](https://github.com/Folds/english/wiki) programming language's Git Cheat Sheet.  
 
+The [Getting Started](https://github.com/Folds/english/wiki/Getting-Started) page describes how to get started using git, GitHub, and this repository. It links to relevant sections of the [Pro Git](http://git-scm.com/book/) book.
+
+You can [Move a Branch Backwards](https://github.com/Folds/english/wiki/Moving-a-Branch-Backwards).
+
+The [Branches](https://github.com/Folds/english/wiki/Branches) page explains the three major branches in this repository: The master branch, the proposed branch, and the development branch.
+
 `git` can be run from a Linux shell, with the current directory set to whichever directory contains the English code.
 
 `git status` shows which files (except the ones listed in `.gitignore`) are not up-to-date in the repository.
