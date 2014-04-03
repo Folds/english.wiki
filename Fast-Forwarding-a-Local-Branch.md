@@ -1,5 +1,5 @@
 This page is part of the [English](https://github.com/Folds/english/wiki) programming language's [Git Cheat Sheet](https://github.com/Folds/english/wiki/Git-Commands).  
-This page shows how to move a branch name forwards, to an later snapshot in the repository.  It assumes that no alternate branches need to be merged in.  You can also [Move a Branch Backwards](https://github.com/Folds/english/wiki/Moving-a-Branch-Backwards).
+This page shows how to move a branch name forwards, to an later snapshot in the repository.  It assumes that no alternate branches need to be merged in.  You can also [Push to GitHub](https://github.com/Folds/english/wiki/Pushing-to-GitHub), or [Move a Branch Backwards](https://github.com/Folds/english/wiki/Moving-a-Branch-Backwards).
 
 Steps 1 - 6 make sure you can get back to where you started.
 
