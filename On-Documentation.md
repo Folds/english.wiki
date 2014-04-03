@@ -1,4 +1,4 @@
-This English programming language project currently has two forms of documentation:
+The [English](https://github.com/Folds/english/wiki) programming language project currently has two forms of documentation:
 
 * This wiki.
 
