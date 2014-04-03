@@ -1,6 +1,6 @@
 This page is the [English](https://github.com/Folds/english/wiki) programming language's Git Cheat Sheet.  
 
-`git` can be run from a Linux shell, with the current directory set to whichever directory contains the Plain English code.
+`git` can be run from a Linux shell, with the current directory set to whichever directory contains the English code.
 
 `git status` shows which files (except the ones listed in `.gitignore`) are not up-to-date in the repository.
 
