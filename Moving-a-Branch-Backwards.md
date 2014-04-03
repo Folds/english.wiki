@@ -1,4 +1,4 @@
-This page is part of the [English](https://github.com/Folds/english/wiki) programming language's [Git Cheat Sheet](https://github.com/Folds/english/wiki/Git-Commands).
+This page is part of the [English](https://github.com/Folds/english/wiki) programming language's [Git Cheat Sheet](https://github.com/Folds/english/wiki/Git-Commands).  
 This page shows how to move a branch name backwards, to an earlier snapshot in the repository.
 
 **Caution:**  Do not move a branch backwards across a GitHub cloning step.
