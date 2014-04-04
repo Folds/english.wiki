@@ -5,7 +5,7 @@ The goals of this project are to:
 * to identify and/or implement easy-to-use tools
   for developing applications in said English programming language.
 
-Major issues have yet to be decided, including:
+Major [issues](https://github.com/Folds/english/wiki/Issues) have yet to be decided, including:
 * The language name.
 * The open-source license.
 * What language to emit.
