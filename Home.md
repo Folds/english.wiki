@@ -10,7 +10,7 @@ Major [issues](https://github.com/Folds/english/wiki/Issues) have yet to be deci
 * The open-source license.
 * What language to emit.
 
-If you have thoughts about any of these issues, please provide your input.
+If you have thoughts about any of the project issues, please provide your input.
 
 The [Git cheatsheet](https://github.com/Folds/english/wiki/Git-Commands) has common Git commands, and links to common scenarios, such as:
 * [Getting Started](https://github.com/Folds/english/wiki/Getting-Started) using git, GitHub, and this repository, with links to relevant sections of the [Pro Git](http://git-scm.com/book/) book.
