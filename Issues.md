@@ -1,6 +1,7 @@
 This page is part of the [English](https://github.com/Folds/english/wiki) programming language's wiki.  
 Issues to addressed:
 
+### Strategy issues:
 #### [11) Need to choose a language name](https://github.com/Folds/english/issues/11)
 "Plain English" is not available.  It is the name of the Osmosian Order's language, at www.osmosian.com  
 "ENGLISH" (in capital letters) is trademarked for an early database product.
