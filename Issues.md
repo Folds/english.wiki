@@ -19,7 +19,7 @@ C-ish languages use two forward slashes (//comment).
 #### [4) Need delimiter for in-line comments](https://github.com/Folds/english/issues/4)
 Plain English uses square brackets ([comment]).  
 Visual Basic does not have this feature.  
-C-ish languages use (/*comment*/).
+C-ish languages use (/\*comment\*/).
 #### [5) How to distinguish similar procedures](https://github.com/Folds/english/issues/5)
 Plain English uses matching parenthetical notes in the procedure header and the procedure call.
 #### [10) Keywords](https://github.com/Folds/english/issues/10)
