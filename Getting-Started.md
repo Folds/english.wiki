@@ -15,7 +15,7 @@ This page is based on http://lifehacker.com/5983680/how-the-heck-do-i-use-github
 
 6. In the shell, go to the directory one above where you want to have your repository.  For example, on a Linux system, this might be: `~/`  On a Windows system, this might be: `My Documents/`
 
-7. Follow the directions in chapter 2.1 [Getting a Git Repository](http://git-scm.com/book/en/Git-Basics-Getting-a-Git-Repository) to clone the repository.  For example:  `git clone git://github.com/Folds/osmosian.git`  This will put a copy of cal's .exe in `~/osmosian/cal-3041.exe` or `My Documents/osmosian/cal-3041.exe`  It will also create a file called `.gitignore` in the same folder, and a subfolder called `.git`  The osmosian `.gitignore` summarizes a bunch of commands, which are explained in chapters 2.2 [Recording Changes to the Repository](http://git-scm.com/book/en/Git-Basics-Recording-Changes-to-the-Repository), 2.3 [Viewing the Commit History](http://git-scm.com/book/en/Git-Basics-Viewing-the-Commit-History), and 2.4 [Undoing Things](http://git-scm.com/book/en/Git-Basics-Undoing-Things)
+7. Follow the directions in chapter 2.1 [Getting a Git Repository](http://git-scm.com/book/en/Git-Basics-Getting-a-Git-Repository) to clone the repository.  For example:  `git clone git://github.com/Folds/osmosian.git`  This will put a copy of cal's .exe in `~/osmosian/cal-3041.exe` or `My Documents/osmosian/cal-3041.exe`  It will also create a file called `.gitignore` in the same folder, and a subfolder called `.git` 
 
     `git remote add osmosian git://github.com/Folds/osmosian.git`
     
