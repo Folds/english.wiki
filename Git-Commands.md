@@ -1,4 +1,4 @@
-This page is the [English](https://github.com/Folds/english/wiki) programming language's Git Cheat Sheet.  
+This page is the [Plain English](https://github.com/Folds/english/wiki) programming language's Git Cheat Sheet.  
 
 The [Getting Started](https://github.com/Folds/english/wiki/Getting-Started) page describes how to get started using git, GitHub, and this repository.  The [Pro Git](http://git-scm.com/book/) book explains the commands shown below, especially in chapters 2.2 [Recording Changes to the Repository](http://git-scm.com/book/en/Git-Basics-Recording-Changes-to-the-Repository), 2.3 [Viewing the Commit History](http://git-scm.com/book/en/Git-Basics-Viewing-the-Commit-History), and 2.4 [Undoing Things](http://git-scm.com/book/en/Git-Basics-Undoing-Things)
 
