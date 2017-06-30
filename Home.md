@@ -1,4 +1,4 @@
-Welcome to the Plain English wiki!
+Welcome to the Plain English programming wiki!
 
 The goal of this project is to identify and/or implement easy-to-use tools
 for developing applications in the Plain English programming language.
