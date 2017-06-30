@@ -1,5 +1,7 @@
-The [English](https://github.com/Folds/english/wiki) programming language project currently has two forms of documentation:
+The [Plain English](https://github.com/Folds/english/wiki) programming language project currently has three forms of documentation:
 
 * This wiki.
 
-* Sample code.  Until this project has a compiler or interpreter of its own, the sample code is written in Plain English.  Plain English is documented by the Osmosian Order at www.osmosian.com
+* The `instructions.pdf` file in the repository's documentation folder.
+
+* The source code in the repository.
