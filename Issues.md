@@ -9,4 +9,3 @@ The license should be chosen to encourage ubiquity.  The language should be usab
 #### [6) Indent procedure bodies](https://github.com/Folds/english/issues/6)
 #### [7) Indent loop bodies](https://github.com/Folds/english/issues/7)
 #### [8) Line wrapping](https://github.com/Folds/english/issues/8)
-#### [9) Sort procedures](https://github.com/Folds/english/issues/9)
