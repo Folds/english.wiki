@@ -8,7 +8,7 @@ The license should be chosen to encourage ubiquity.  The language should be usab
 #### [13) Can the noodle library and the compiler be packaged to run on Try It Online?](https://github.com/Folds/english/issues/13)
 
 ### Regression testing:
-#### The `demoed fixes.txt` file in the source code repository contains a list of features that have not yet been regression tested.  Some of the them have more-or-less practical test plans.  When the features have automated regression tests, they can be moved from `demoed fixes.txt` to `done issues.txt` .
+The `demoed fixes.txt` file in the source code repository contains a list of features that have not yet been regression tested.  Some of the them have more-or-less practical test plans.  When the features have automated regression tests, they can be moved from `demoed fixes.txt` to `done issues.txt` .
 
 ### Pretty printing issues:
 #### [6) Indent procedure bodies](https://github.com/Folds/english/issues/6)
@@ -16,4 +16,4 @@ The license should be chosen to encourage ubiquity.  The language should be usab
 #### [8) Line wrapping](https://github.com/Folds/english/issues/8)
 
 ### Feature requests:
-#### Many feature requests are listed in the issues.txt file in the source code repository.
+Many feature requests are listed in the `issues.txt` file in the source code repository.
