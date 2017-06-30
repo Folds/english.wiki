@@ -7,7 +7,7 @@ There are two themes:
 
 ***
 
-This project's language syntax is fully compatible with the language syntax of the Osmosian Order's official releases at www.osmosian.com . As described in the Compatibility Notes, this project also includes syntax features that are part of the Osmosian Order's latest development version that have not yet been included in the Osmosian Order's official releases.
+This project's language syntax is fully compatible with the language syntax of the Osmosian Order's official releases at www.osmosian.com . As described in the [Compatibility Notes](https://github.com/Folds/english/wiki/Compatibility-Notes), this project also includes syntax features that are part of the Osmosian Order's latest development version that have not yet been included in the Osmosian Order's official releases.
 
 (1) There are five kinds of sentences:  
 (a) type definitions, which always start with A, AN, or SOME;  
