@@ -15,5 +15,5 @@ The license should be chosen to encourage ubiquity.  The language should be usab
 #### [7) Indent loop bodies](https://github.com/Folds/english/issues/7)
 #### [8) Line wrapping](https://github.com/Folds/english/issues/8)
 
-### Feature requests
-#### Many feature requests are listed in the `issues.txt` file in the source code repository.
+### Feature requests:
+#### Many feature requests are listed in the issues.txt file in the source code repository.
