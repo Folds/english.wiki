@@ -1,4 +1,4 @@
-This page is part of the [English](https://github.com/Folds/english/wiki) programming language's wiki.  
+This page is part of the [Plain English](https://github.com/Folds/english/wiki) programming language's wiki.  
 Issues to addressed:
 
 ### Strategy issues:
