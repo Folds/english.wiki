@@ -1,4 +1,4 @@
-This page is part of the [English](https://github.com/Folds/english/wiki) programming language's [Git Cheat Sheet](https://github.com/Folds/english/wiki/Git-Commands).  
+This page is part of the [Plain English](https://github.com/Folds/english/wiki) programming language's [Git Cheat Sheet](https://github.com/Folds/english/wiki/Git-Commands).  
 This page shows how to move a local branch name backwards, to an earlier snapshot in the repository.  
 You can also [Fast Forward a Local Branch](https://github.com/Folds/english/wiki/Fast-Forwarding-a-Local-Branch), or [Push to GitHub](https://github.com/Folds/english/wiki/Pushing-to-GitHub).
 
