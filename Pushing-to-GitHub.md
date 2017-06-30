@@ -1,4 +1,4 @@
-This page is part of the [English](https://github.com/Folds/english/wiki) programming language's [Git Cheat Sheet](https://github.com/Folds/english/wiki/Git-Commands).  
+This page is part of the [Plain English](https://github.com/Folds/english/wiki) programming language's [Git Cheat Sheet](https://github.com/Folds/english/wiki/Git-Commands).  
 This page shows how to push a branch to a remote repository, such as GitHub.
 
 **Caution:**  Do not move a branch backwards across a GitHub cloning step.
