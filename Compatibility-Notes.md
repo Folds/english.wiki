@@ -5,7 +5,7 @@ This project is an authorized dynamic fork, which started with version 3040 of t
 **Version 4700** is currently published by the Osmosian Order.  It includes several syntax features that are not included in version 3040.  Version 4700's executable can compile the source code for version 3040, but version 3040's executable cannot compile the source code for version 4700.  The version 4700 syntax features are:
 * Multi-line headers, with alternate wordings
 * "reamish" files are not considered to be source code, so "writer" files and source code can be in the same project folder(s).
-* "can't" is a synonym for "can not" and "cannot", not "ca".
+* "can't" is a synonym for "can not" and "cannot", not "ca not".
 * synonyms for "backward"
 * more synonyms for "at" and "on".
 * similes are handled differently from other uses of "as".
