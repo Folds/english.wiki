@@ -5,7 +5,7 @@
 [Syntax](https://github.com/Folds/english/wiki/Syntax)  
 [Compatibility Notes](https://github.com/Folds/english/wiki/Compatibility-Notes)  
   
-[Git Commands](https://github.com/Folds/english/wiki/Git-Commands)
+[Git Commands](https://github.com/Folds/english/wiki/Git-Commands):
 * [Getting Started](https://github.com/Folds/english/wiki/Getting-Started)
 * [Moving a Branch Backwards](https://github.com/Folds/english/wiki/Moving-a-Branch-Backwards)
 * [Fast Forwarding a Local Branch](https://github.com/Folds/english/wiki/Fast-Forwarding-a-Local-Branch)
