@@ -8,6 +8,6 @@
 [Git Commands](https://github.com/Folds/english/wiki/Git-Commands):
 * [Getting Started](https://github.com/Folds/english/wiki/Getting-Started)
 * [Moving a Branch Backwards](https://github.com/Folds/english/wiki/Moving-a-Branch-Backwards)
-* [Temp Branch on an Earlier Commit](https://github.com/Folds/english/wiki/Temp-Branch-on-an-Earlier-Commit)
+* [Temp Branch on Earlier Commit](https://github.com/Folds/english/wiki/Temp-Branch-on-an-Earlier-Commit)
 * [Fast Forwarding a Local Branch](https://github.com/Folds/english/wiki/Fast-Forwarding-a-Local-Branch)
 * [Pushing to GitHub](https://github.com/Folds/english/wiki/Pushing-to-GitHub)
