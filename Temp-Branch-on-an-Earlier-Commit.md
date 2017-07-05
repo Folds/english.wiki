@@ -7,7 +7,7 @@ Git and GitKraken offer three options for [resetting](https://support.gitkraken.
 If what you want to do is:
 
  * keep all existing commits in the repository,
- * change which commit is the highlighted commit in the "Commit Graph" portion of the user interface, and
+ * change which commit is the highlighted commit in the "Commit Graph" portion of the GitKraken user interface, and
  * swap out the contents of the working directory to match the highlighted commit,
 
 none of these three choices are appropriate.
