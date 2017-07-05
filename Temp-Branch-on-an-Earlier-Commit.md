@@ -12,7 +12,7 @@ If what you want to do is:
 
 none of these three choices are appropriate.
 
-Instead, create a temporary new branch at the highlighted commit.  For example, you might want to do this as part of the following scenario:
+Instead, create a temporary new branch at the commit you want to highlight.  For example, you might want to do this as part of the following scenario:
 
 1. Suppose you **have a folder (where you really do your work) that is separate from** the folder that Git thinks is **your working directory.**  When you are ready to check stuff in, you copy the updated files and subfolders from "where you really do your work" to Git's working directory.  When you need to get an old copy of a file, you can use this procedure to do so. 
 2. Suppose you are **working in a branch, such as `dev`**.
