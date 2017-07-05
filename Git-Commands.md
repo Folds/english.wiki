@@ -5,7 +5,7 @@ The [Getting Started](https://github.com/Folds/english/wiki/Getting-Started) pag
 
 The [Branches](https://github.com/Folds/english/wiki/Branches) page explains the three major branches in this repository: The master branch, the proposed branch, and the development branch.
 
-You can [Move a Branch Backwards](https://github.com/Folds/english/wiki/Moving-a-Branch-Backwards), or [Fast-Forward a Local Branch](https://github.com/Folds/english/wiki/Fast-Forwarding-a-Local-Branch), or [Push a Branch to GitHub](https://github.com/Folds/english/wiki/Pushing-to-GitHub).
+You can [Move a Branch Backwards](https://github.com/Folds/english/wiki/Moving-a-Branch-Backwards), or [Fast-Forward a Local Branch](https://github.com/Folds/english/wiki/Fast-Forwarding-a-Local-Branch), or [Push a Branch to GitHub](https://github.com/Folds/english/wiki/Pushing-to-GitHub).  To retrieve old versions of files and folders, you can create a [Temp Branch on an Earlier Commit](https://github.com/Folds/english/wiki/Temp-Branch-on-an-Earlier-Commit).
 
 `git` can be run from a Linux shell, with the current directory set to whichever directory contains the English code.
 
