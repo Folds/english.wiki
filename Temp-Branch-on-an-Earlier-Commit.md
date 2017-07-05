@@ -1,4 +1,4 @@
-GitKraken offers three options for [resetting](https://support.gitkraken.com/working-with-files/commits#resetting-commits) a branch to a previous commit.  All three of these options change which commit is the highlighted commit in the "Commit Graph" portion of the user interface:
+Git and GitKraken offer three options for [resetting](https://support.gitkraken.com/working-with-files/commits#resetting-commits) a branch to a previous commit.  All three of these options change which commit is the highlighted commit in the "Commit Graph" portion of the user interface:
 
  * Soft - keep all changes
  * Mixed - keep working copy, but reset index
