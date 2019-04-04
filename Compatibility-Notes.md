@@ -24,6 +24,8 @@ Executables compiled by versions in the 40xx series return a `return code` that 
 **Version 4013** was the master version in this repository from June 29, 2017 through September 17, 2018.  In addition to versions 4010's and 4700's new syntax features, it also treated "ain't" as a synonym for "isn't" and "aren't".  This feature is part of the Osmosian Order's latest development version.  Version 4013 can compile the source code for version 3040, but version 3040 cannot compile the source code for version 4013.  Version 4013 can compile the source code for versions 4001-4011 and 4700.  Version 4013's compiler's `to test (the compiler)` routine calls a routine `to test (the compiler - parse ain't)`.  Versions 4001-4011 and 4700 can compile version 4013 if (and only if) this call is commented out from version 4013's source code.  Briefly, the 4013 feature is:
 * "ain't" is a synonym for "is not" and "are not", not "ai not".
 
-**Version 4016** was the master version in this repository from September 18, 2018 through March 28, 2019.  It is fully syntax-compatible with version 4013, and has the same cross-compatibility (with respect to other versions) as version 4013.
+**Versions 4016 through 4018** are fully syntax-compatible with version 4013, and have the same cross-compatibility (with respect to other versions) as version 4013.
 
-**Version 4017** became the master version in this repository on March 29, 2019.  It is fully syntax-compatible with version 4013-4016, and has the same cross-compatibility (with respect to other versions) as version 4013.  
+ * **Version 4016** was the master version in this repository from September 18, 2018 through March 28, 2019.
+ * **Version 4017** was the master version in this repository from Mach 29, 2019 through April 3, 2019.
+ * **Version 4018** became the master version in this repository on March 29, 2019.
